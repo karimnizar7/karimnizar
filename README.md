@@ -1,14 +1,32 @@
 <div align="center">
 
-# 👋 Hi, I'm Karim Nizar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24,27&height=200&section=header&text=KARIM%20NIZAR&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Architect%20of%20Digital%20Experiences&descSize=18&descAlignY=55"/>
 
-### 🚀 Full Stack Developer | Flutter • Laravel • Next.js • Spring Boot
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Building+Innovative+Web+%26+Mobile+Apps;Flutter+%2B+Laravel+%2B+Next.js+Expert;Transforming+Ideas+into+Reality" alt="Typing SVG" />
+```ascii
+╔══════════════════════════════════════════════════════════════════════════╗
+║  🚀 Transforming ideas into scalable, production-ready applications      ║
+║  💡 Flutter • Laravel • Next.js • Spring Boot                            ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
 
-[![Location](https://img.shields.io/badge/📍_Casablanca-Morocco-6366F1?style=for-the-badge)](https://www.google.com/maps/place/Casablanca)
-[![Email](https://img.shields.io/badge/Email-knizar505@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:knizar505@gmail.com)
-[![Phone](https://img.shields.io/badge/Tel-+212_700_178_651-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212700178651)
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+Innovative+Mobile+%26+Web+Solutions;Flutter+%2B+Laravel+%2B+Next.js+Expert;Currently+%40+Indegate+Consulting;Based+in+Casablanca%2C+Morocco+🇲🇦)](https://git.io/typing-svg)
+
+<br>
+
+**📍 Location:** Casablanca, Morocco  
+**💼 Current Role:** Full Stack Developer @ Indegate Consulting  
+**🎓 Education:** Master's in Software Engineering (FST Settat)  
+**🌐 Languages:** Arabic • French • English
+
+<br>
+
+[![Email](https://img.shields.io/badge/knizar505@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b27)](mailto:knizar505@gmail.com)
+[![Phone](https://img.shields.io/badge/+212_700_178_651-25D366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=1a1b27)](tel:+212700178651)
+[![LinkedIn](https://img.shields.io/badge/karim--nizar-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://www.linkedin.com/in/karim-nizar)
 
 </div>
 
@@ -16,353 +34,187 @@
 
 ## 🎯 About Me
 
-> 💡 **My Mission:** Crafting scalable, user-centric applications that solve real-world problems through elegant code and innovative design.
+I'm a passionate Full Stack Developer who believes in writing clean, efficient code that makes a difference. With expertise spanning mobile and web development, I specialize in creating seamless user experiences backed by robust architectures.
 
-**🔹 Full Stack Developer** with expertise in building modern web and mobile applications  
-**🔹 Based in** Sidi Maarouf, Casablanca 🇲🇦  
-**🔹 Currently at** Indegate Consulting  
-**🔹 Education:** Master's in Software Engineering (FST Settat) | Bachelor's in Web & Mobile Dev (EST Casablanca)  
-**🔹 Languages:** Arabic (Native), French (Fluent), English (Fluent)  
-**🔹 Passionate about:** Tech Innovation, Mobile Apps, Clean Architecture, UX/UI Design  
+**My approach:** Start with the user, work backwards to the technology. Every line of code should serve a purpose, every feature should solve a real problem.
+
+**Currently focused on:** Building scalable Flutter applications, architecting RESTful APIs, and crafting modern web experiences with Next.js.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Technical Arsenal
 
 <div align="center">
 
-### 🎨 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-
-### ⚙️ Backend Development
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-### 📱 Mobile Development
+### Mobile Development
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-### 🗄️ Database & Storage
+### Frontend Technologies
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Backend Technologies
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+### Database & Cloud
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-### 🚀 DevOps & Deployment
+### DevOps & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![Koyeb](https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-
-### 🎯 Methodologies & Design
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![UML](https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logo=uml&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
 ---
 
-## 💼 Professional Experience
+## 🏢 Professional Experience
 
-### 🏢 **Indegate Consulting** — Full Stack Developer
-`May 2025 - Present` | Casablanca, Morocco
+### **Full Stack Developer** • Indegate Consulting
+**May 2025 - Present** | Casablanca, Morocco
+
+#### 🚀 Key Projects
+
+**📱 Gestion 22 Delegation** *(Flutter + Laravel + AI)*
+A comprehensive delegation management system featuring smart consultations, dynamic scheduling, Trello-style task boards, real-time chat, and an AI-powered expert chatbot. Built with security-first architecture and advanced analytics.
+
+**🌐 Web Applications Portfolio**
+- **Indegate Consulting Official Site** → [indegate.vercel.app](https://indegate.vercel.app/)
+- **KYT Solutions Morocco** → [sanitaire.kytmaroc.com](https://sanitaire.kytmaroc.com/)
+- **Indatex Platform** → [indatex.io](http://indatex.io/)
+
+**Responsibilities:** Architecting mobile applications • Designing RESTful APIs • Building high-performance web apps • Server deployment and management • Brand identity design
+
+---
+
+## 🎓 Education
+
+**Master's Degree** • FST Settat  
+Software Engineering & Application Development
+
+**Bachelor's Degree** • EST Casablanca  
+Web & Mobile Application Development
+
+**Technical Diploma (DTS)** • ISTA Casablanca  
+Computer Science Development
+
+---
+
+## 🌟 Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-#### 📱 Mobile Applications
-**🎯 Gestion 22 Delegation** (Flutter + Laravel)
-- ✅ Smart consultations management
-- 📅 Dynamic agenda & scheduling
-- 🎉 Events tracking system
-- 📋 Trello-style task board
-- 💬 Real-time chat messaging
-- 🤖 Expert AI-powered chatbot
-- 🔐 Secure authentication & authorization
-- 📊 Advanced analytics dashboard
+### 📱 Gestion 22 Delegation
+**Stack:** Flutter, Laravel, AI Integration
+
+A complete management ecosystem with consultations tracking, dynamic agenda, event management, Trello-inspired task boards, real-time messaging, AI chatbot assistance, and secure authentication. Features advanced analytics dashboard for data-driven decisions.
+
+*Production Application*
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-#### 🌐 Web Applications
-**💻 Indegate Consulting Official Site**
-- Built with Next.js & React
-- Modern responsive design
-- SEO optimized
-- [🔗 Visit Site](https://indegate.vercel.app/)
+### 💪 Gym Management System
+**Stack:** Spring Boot, Angular, PostgreSQL
 
-**🏥 KYT Solutions Morocco**
-- Next.js powered platform
-- Custom logo design
-- Healthcare solutions
-- [🔗 Visit Site](https://sanitaire.kytmaroc.com/)
+Enterprise-grade gym solution featuring planning and scheduling, payment management, time tracking dashboard, comprehensive admin panel, and a public-facing showcase website.
 
-**📊 Indatex Platform**
-- Market analysis tools
-- Research dashboard
-- [🔗 Visit Site](http://indatex.io/)
+*Full-Stack Enterprise Solution*
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏢 Corporate Web Platforms
+**Stack:** Next.js, React, TypeScript
+
+Built and deployed multiple production websites including Indegate Consulting, KYT Solutions Morocco, and Indatex Platform. Focused on modern design, optimal performance, and SEO best practices.
+
+*Live Production Sites*
+
+</td>
+<td width="50%">
+
+### 💼 Invoice Management System
+**Stack:** React, Laravel, MySQL
+
+Complete invoicing platform with automated workflows, real-time updates, and comprehensive reporting. Streamlines business operations with intuitive UI and robust backend.
+
+*Professional Business Application*
 
 </td>
 </tr>
 </table>
 
-**🔧 Key Responsibilities:**
-- 🏗️ Architecting complex Flutter mobile applications
-- ⚡ Designing RESTful APIs with Laravel
-- 🎨 Building high-performance web apps with Next.js
-- ☁️ Deploying & managing servers via Hostinger/cPanel
-- 🎭 Creating brand identities & logo designs
-
 ---
 
-## 🎓 Educational Background
-
-**🏆 Master's Degree** — FST Settat  
-*Software Engineering & Application Development*
-
-**🎯 Bachelor's Degree** — EST Casablanca  
-*Web & Mobile Application Development*
-
-**📚 Technical Diploma (DTS)** — ISTA Casablanca  
-*Computer Science Development*
-
-**🎓 International Baccalaureate** — Groupe Scolaire Carrefour  
-*Physics & Chemistry Specialization*
-
----
-
-## 🚀 Featured Projects
+## 💡 Core Competencies
 
 <div align="center">
 
-### 🌟 Production Applications
+| Autonomy | Time Management | Teamwork | Leadership |
+|:---:|:---:|:---:|:---:|
+| ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/mobile-order.png" width="64"/>
-
-**📱 Gestion 22 Delegation**
-
-`Flutter` `Laravel` `AI`
-
-Complete management system with chat, Trello board, and AI chatbot
-
-🔒 *Private*
-
-</td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/dumbbell.png" width="64"/>
-
-**💪 Gym Management System**
-
-`Spring Boot` `Angular` `PostgreSQL`
-
-Complete gym solution with:
-- 📅 Planning & scheduling
-- 💳 Payment management
-- ⏱️ Time tracking dashboard
-- 🖥️ Admin control panel
-- 🌐 Showcase website
-
-*Full-stack enterprise solution*
-
-</td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/business.png" width="64"/>
-
-**🏢 Indegate Consulting**
-
-`Next.js` `React` `Vercel`
-
-Modern corporate website
-
-[🔗 Visit](https://indegate.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/health-book.png" width="64"/>
-
-**🏥 KYT Solutions**
-
-`Next.js` `Custom Design`
-
-Healthcare solutions platform + Logo design
-
-[🔗 Visit](https://sanitaire.kytmaroc.com/)
-
-</td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/combo-chart.png" width="64"/>
-
-**📊 Indatex Platform**
-
-`Next.js` `React` `Analytics`
-
-Advanced market research & analysis tools
-
-[🔗 Visit](http://indatex.io/)
-
-</td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/000000/invoice.png" width="64"/>
-
-**💼 Invoice Management**
-
-`React` `Laravel` `MySQL`
-
-Complete invoicing system with automated workflows
-
-📁 *Professional Project*
-
-</td>
-</tr>
-</table>
+| Creativity | Flexibility | Problem Solving | Communication |
+|:---:|:---:|:---:|:---:|
+| ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 
 </div>
 
 ---
 
-## 🎯 Core Competencies
+## 🛤️ Professional Journey
 
-<div align="center">
+**Developer Intern** • Indegate Consulting  
+*February 2025 - May 2025* | Intensive training on Flutter, Laravel & Next.js
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/goal.png" width="48"/><br/>
-<b>Autonomy</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/clock.png" width="48"/><br/>
-<b>Time Management</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/collaboration.png" width="48"/><br/>
-<b>Teamwork</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/leader.png" width="48"/><br/>
-<b>Leadership</b><br/>
-⭐⭐⭐⭐
-</td>
-</tr>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/idea.png" width="48"/><br/>
-<b>Creativity</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/refresh.png" width="48"/><br/>
-<b>Flexibility</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/problem-solving.png" width="48"/><br/>
-<b>Problem Solving</b><br/>
-⭐⭐⭐⭐⭐
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/communication.png" width="48"/><br/>
-<b>Communication</b><br/>
-⭐⭐⭐⭐
-</td>
-</tr>
-</table>
+**Full Stack Developer Intern** • Fiduciaire Brighten  
+*March 2024 - May 2024* | Deployed Laravel applications, built invoice & quotation systems
 
-</div>
+**Backend Developer Intern** • Car Rental Agency  
+Developed appointment management app with Laravel, Bootstrap, and mass email integration
+
+**Web Developer** • Remote Internship  
+*January 2023 - April 2023* | Built driving school management app (Java JEE, Oracle SQL)
 
 ---
 
-## 🌟 Professional Journey & Internships
+## 📈 What I'm Up To
 
-<details>
-<summary>🔍 <b>Click to explore my professional experiences</b></summary>
+```yaml
+currently_working_on:
+  - Mobile apps with Flutter
+  - Scalable backend APIs with Laravel
+  - Modern web applications with Next.js
 
-<br/>
+currently_learning:
+  - Cloud architecture (AWS/GCP)
+  - AI/ML integration patterns
+  - Microservices design
 
-### 🏢 **Indegate Consulting** — Developer Intern
-`February 2025 - May 2025` | Casablanca
-- 📚 Intensive training on Flutter, Laravel & Next.js
-- 🏗️ Prepared for large-scale mobile & web projects
-- 👥 Collaborated with senior developers on best practices
-
----
-
-### 💼 **Fiduciaire Brighten** — Full Stack Developer Intern
-`March 2024 - May 2024` | Casablanca
-- 🚀 Deployed multiple Laravel applications to production
-- 💳 Built invoice management system (React + Laravel)
-- 📋 Developed quotation management platform
-- 🔧 Implemented automated workflows
-
----
-
-### 🚗 **Car Rental Agency** — Backend Developer Intern
-- 📅 Created appointment & quotation management app
-- 🎨 Laravel + Bootstrap + Tailwind CSS + AdminLTE
-- 📧 Implemented mass email system
-- 🎯 Integrated Winbest template
-
----
-
-### 🌐 **Remote Internship** — Web Developer
-`January 2023 - April 2023`
-- 🚗 Developed driving school management web app
-- 💻 Stack: Java JEE, Bootstrap, HTML/CSS, JavaScript
-- 🗄️ Database: Oracle SQL
-- 📊 Complete student & course tracking system
-
----
-
-### 🎓 **Academic Projects Portfolio**
-
-**🛒 E-Commerce Platform**
-- Full-featured online store
-- Shopping cart & payment integration
-- Admin dashboard
-
-**⚡ Optima Application**
-- Spring Boot + Angular + PostgreSQL
-- RESTful API architecture
-- Real-time data processing
-
-**📍 Android GPS Tracker**
-- Real-time location tracking
-- Altitude monitoring
-- Map integration
-
-**🎓 Online Learning Platform**
-- Java JEE + Oracle SQL
-- Course management system
-- Student progress tracking
-
-</details>
+interests:
+  - Open source contributions
+  - Tech blogging
+  - Mentoring junior developers
+```
 
 ---
 
@@ -370,10 +222,16 @@ Complete invoicing system with automated workflows
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:knizar505@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karim-nizar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://karim-nizar.dev)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/212700178651)
+I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+
+**💬 Reach out for collaboration on:**  
+Mobile applications • Web development • API architecture • Technical consulting
+
+<br>
+
+[![Email Me](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:knizar505@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karim-nizar)
+[![WhatsApp](https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/212700178651)
 
 </div>
 
@@ -381,22 +239,18 @@ Complete invoicing system with automated workflows
 
 <div align="center">
 
-### 💭 My Coding Philosophy
+### 💭 Philosophy
 
-> *"First, solve the problem. Then, write the code."* — John Johnson
+**"First, solve the problem. Then, write the code."** — John Johnson
 
-### ⚡ What Drives Me
+**"Code is poetry written in logic."**
 
-**Working On:** Mobile Apps with Flutter | Scalable Backend APIs | Modern Web Applications  
-**Learning:** Cloud Architecture (AWS/GCP) | AI/ML Integration | Microservices Patterns  
-**Interests:** Open Source Contributions | Tech Blogging | Mentoring Junior Developers  
+<br>
 
----
+*Building the future, one commit at a time* ⚡
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontAlignY=70&animation=twinkling&fontColor=fff"/>
+<br>
 
-### 💼 Open to Collaboration & Exciting Opportunities!
-
-**⚡ "Code is poetry written in logic"**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24,27&height=120&section=footer"/>
 
 </div>
