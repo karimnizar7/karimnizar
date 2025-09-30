@@ -16,28 +16,14 @@
 
 ## 🎯 About Me
 
-```typescript
-const karim = {
-    role: "Full Stack Developer",
-    location: "Sidi Maarouf, Casablanca 🇲🇦",
-    company: "Indegate Consulting",
-    education: {
-        master: "FST Settat - Software Engineering",
-        bachelor: "EST Casablanca - Web & Mobile Dev",
-        dts: "ISTA Casablanca - Computer Science"
-    },
-    languages: {
-        arabic: "Native",
-        french: "Fluent",
-        english: "Fluent"
-    },
-    passion: ["Tech Innovation", "Mobile Apps", "Clean Architecture", "UX/UI Design"],
-    currentlyLearning: ["Microservices", "AI Integration", "Cloud Architecture"],
-    funFact: "I turn coffee ☕ into code 💻"
-};
-```
-
 > 💡 **My Mission:** Crafting scalable, user-centric applications that solve real-world problems through elegant code and innovative design.
+
+**🔹 Full Stack Developer** with expertise in building modern web and mobile applications  
+**🔹 Based in** Sidi Maarouf, Casablanca 🇲🇦  
+**🔹 Currently at** Indegate Consulting  
+**🔹 Education:** Master's in Software Engineering (FST Settat) | Bachelor's in Web & Mobile Dev (EST Casablanca)  
+**🔹 Languages:** Arabic (Native), French (Fluent), English (Fluent)  
+**🔹 Passionate about:** Tech Innovation, Mobile Apps, Clean Architecture, UX/UI Design  
 
 ---
 
@@ -51,6 +37,7 @@ const karim = {
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -75,12 +62,14 @@ const karim = {
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-### 🚀 DevOps & Tools
+### 🚀 DevOps & Deployment
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![Koyeb](https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 
 ### 🎯 Methodologies & Design
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
@@ -147,17 +136,17 @@ const karim = {
 
 ## 🎓 Educational Background
 
-```mermaid
-graph LR
-    A[🎓 International Bac<br/>Physics & Chemistry] --> B[📚 DTS<br/>ISTA Casablanca<br/>Computer Science]
-    B --> C[🎯 Bachelor<br/>EST Casablanca<br/>Web & Mobile Dev]
-    C --> D[🏆 Master<br/>FST Settat<br/>Software Engineering]
-    
-    style A fill:#e3f2fd,stroke:#1976d2
-    style B fill:#bbdefb,stroke:#1976d2
-    style C fill:#90caf9,stroke:#1565c0
-    style D fill:#42a5f5,stroke:#0d47a1
-```
+**🏆 Master's Degree** — FST Settat  
+*Software Engineering & Application Development*
+
+**🎯 Bachelor's Degree** — EST Casablanca  
+*Web & Mobile Application Development*
+
+**📚 Technical Diploma (DTS)** — ISTA Casablanca  
+*Computer Science Development*
+
+**🎓 International Baccalaureate** — Groupe Scolaire Carrefour  
+*Physics & Chemistry Specialization*
 
 ---
 
@@ -250,23 +239,6 @@ Complete invoicing system with automated workflows
 </td>
 </tr>
 </table>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117)](https://git.io/streak-stats)
 
 </div>
 
@@ -402,7 +374,6 @@ Complete invoicing system with automated workflows
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karim-nizar)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://karim-nizar.dev)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/212700178651)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
 
@@ -414,65 +385,17 @@ Complete invoicing system with automated workflows
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
-### ⚡ Developer Life
+### ⚡ What Drives Me
 
-```javascript
-class KarimNizar extends Developer {
-  constructor() {
-    super();
-    this.name = "Karim Nizar";
-    this.role = "Full Stack Developer";
-    this.location = "Casablanca, Morocco";
-  }
-
-  dailyRoutine() {
-    while(this.awake) {
-      this.drink("coffee");
-      this.code();
-      this.solve("problems");
-      this.learn("new technologies");
-      this.build("awesome projects");
-    }
-  }
-
-  getCurrentStatus() {
-    return {
-      coding: "Flutter App 🚀",
-      learning: "Microservices Architecture 📚",
-      listening: "Lo-Fi Beats 🎵"
-    };
-  }
-}
-```
-
----
-
-### 🎯 Current Focus
-
-```yaml
-Working_On: 
-  - Mobile Apps with Flutter
-  - Scalable Backend APIs
-  - Modern Web Applications
-
-Learning:
-  - Cloud Architecture (AWS/GCP)
-  - AI/ML Integration
-  - Microservices Patterns
-
-Interests:
-  - Open Source Contributions
-  - Tech Blogging
-  - Mentoring Junior Developers
-```
+**Working On:** Mobile Apps with Flutter | Scalable Backend APIs | Modern Web Applications  
+**Learning:** Cloud Architecture (AWS/GCP) | AI/ML Integration | Microservices Patterns  
+**Interests:** Open Source Contributions | Tech Blogging | Mentoring Junior Developers  
 
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontAlignY=70&animation=twinkling&fontColor=fff"/>
 
 ### 💼 Open to Collaboration & Exciting Opportunities!
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
 **⚡ "Code is poetry written in logic"**
 
